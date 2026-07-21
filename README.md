@@ -55,8 +55,7 @@ This project focuses on detecting and classifying different types of skin diseas
 - Confusion Matrix
 - ROC-AUC Curve
 
-## Results
 - ## Results
 - Evaluated multiple multiclass classification models using Accuracy, Precision, Recall, and F1-Score.
-- The tuned Support Vector Machine (SVM) and Artificial Neural Network (ANN) achieved the highest accuracy of approximately 97.3%.
+- The tuned **Support Vector Machine (SVM)** and **Artificial Neural Network (ANN)** achieved the highest accuracy of approximately **97.3%**.
 - Although both models performed equally well, the **tuned ANN** is preferred for predicting new skin disease images due to its ability to learn complex non-linear patterns more effectively.
