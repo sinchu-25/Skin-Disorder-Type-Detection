@@ -3,7 +3,7 @@
 This project focuses on detecting and classifying different types of skin diseases using multiclass classification algorithms. The model analyzes skin lesion images, applies image preprocessing and feature extraction techniques, and uses machine learning models to accurately classify skin diseases into predefined categories.
 
 ## Project Structure
-- Jupyter Notebook (PRCP-1027-Skin-Disorder)
+- Jupyter Notebook (PRCP-1027-Skin-Disorder.ipynb)
 - README.md
 
 ## Technologies Used
@@ -55,7 +55,7 @@ This project focuses on detecting and classifying different types of skin diseas
 - Confusion Matrix
 - ROC-AUC Curve
 
-- ## Results
+## Results
 - Evaluated multiple multiclass classification models using Accuracy, Precision, Recall, and F1-Score.
 - The tuned **Support Vector Machine (SVM)** and **Artificial Neural Network (ANN)** achieved the highest accuracy of approximately **97.3%**.
 - Although both models performed equally well, the **tuned ANN** is preferred for predicting new skin disease images due to its ability to learn complex non-linear patterns more effectively.
